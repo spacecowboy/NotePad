@@ -1,0 +1,9 @@
+NoNonsense Notes v7.2.6
+
+Höjdpunkter:
+- Slutförde handledningen på https://github.com/spacecowboy/NotePad/blob/master/documents/TUTORIAL.md
+- Rättade genvägswidgeten för nyare Android-versioner
+- Rättade fel i widgeten för anteckningslistan
+- Lade till officiellt stöd för Android 16
+- Förbättrade datumvisningen i vyerna "sökresultat" och "arkiverade anteckningar"
+- Uppdatera infrastrukturen för att bygga appen

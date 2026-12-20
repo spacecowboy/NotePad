@@ -1,0 +1,15 @@
+NoNonsense Notes v7.1.4
+
+Höjdpunkter:
+- Uppdaterade översättningarna
+- Visa animationer endast om de är aktiverade i systeminställningarna #501
+- Rätta ett fel som fick vilande påminnelser att visas igen
+- Dölj slutförande i aviseringar för anteckningar, rättar #312
+- Visa slutförda anteckningar i widgeten
+- Tillåt installation från flera appbutiker samtidigt
+- Rätta ett fel som dolde sökförslag
+
+Detaljer:
+- Lade till ett Fastlane-flöde för publicering i Play Butik. Flödet körs bara för taggar
+- Uppdatera beroenden
+- Kodstädning

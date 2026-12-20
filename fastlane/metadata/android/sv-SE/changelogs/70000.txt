@@ -1,0 +1,13 @@
+v7.0.0: NoNonsense Notes
+
+Höjdpunkter:
+- Nu kompatibel med Android 12
+- Ta bort synkronisering med Google Tasks
+- ORG- och JSON-filer kan nu sparas på några utvalda platser. Du kan välja vilka.
+
+Detaljer:
+- Höj mål-SDK till version 32
+- Uppgradera till AndroidX-biblioteken
+- Rätta alla tester
+- Uppgradera beroenden och Gradle
+- Allmän kodstädning

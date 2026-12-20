@@ -1,0 +1,6 @@
+﻿NoNonsense Notes v7.1.9
+
+Höjdpunkter:
+- Översatt via Weblate
+- Uppdaterade beroenden och Gradle
+- Rättade ett fel som fick anteckningarna att försvinna vid datumsortering, se #525

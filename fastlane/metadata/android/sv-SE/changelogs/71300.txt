@@ -1,0 +1,10 @@
+NoNonsense Notes v7.1.3
+
+Höjdpunkter:
+- Översatt via Weblate
+- Lägg till en handledning på nätet
+- Sluta begära åtkomst till Google-kontot
+
+Detaljer:
+- Gränssnittsjusteringar
+- Kodstädning

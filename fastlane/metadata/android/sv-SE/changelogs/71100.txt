@@ -1,0 +1,13 @@
+﻿NoNonsense Notes v7.1.1
+
+Höjdpunkter:
+- Översatt via Weblate
+- Lade till en global synkroniseringsinställning som helt kan förhindra att synkroniseringskoden körs
+- Ändrade behörigheter
+- Genvägsikonen visas nu i "simple launcher"
+- Förhindra redigering av påminnelser när anteckningen är låst
+- Rätta ett fel som visade en tom anteckning när en länk delades
+
+Detaljer:
+- Mindre gränssnittsförbättringar
+- Ta bort oanvänd kod

@@ -1,0 +1,9 @@
+﻿NoNonsense Notes v7.1.8
+
+Höjdpunkter:
+- Uppdaterade översättningarna via Weblate
+- Uppdaterade beroenden och byggverktyg
+- Ändra textstorleken i vissa gränssnittselement så att texten inte kapas
+- Uppdaterade infrastrukturen för automatiska tester
+- Allmänna stabilitetsförbättringar
+- Rättade #509 så att återkommande påminnelser hanterar bytet mellan sommar- och normaltid när de schemaläggs på nytt

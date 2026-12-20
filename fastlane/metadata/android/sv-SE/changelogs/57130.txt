@@ -1,0 +1,5 @@
+v5.7.1: NoNonsense Notes
+
+Höjdpunkter:
+- Rätta synkroniseringen med Google Tasks.
+- Rätta ett fel som kunde radera alla anteckningar vid synkronisering med Google Tasks.

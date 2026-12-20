@@ -1,0 +1,11 @@
+NoNonsense Notes v7.1.0
+
+Höjdpunkter:
+- Förbättrad filväljare för säkerhetskopior
+- Flyttade ORG-filer till en förvald mapp
+- Uppdaterade översättningarna via Weblate
+- Rättade ett fel som duplicerade påminnelser när anteckningar öppnades på nytt
+
+Detaljer:
+- Rikta in sig på Android 13
+- Gränssnittsjusteringar
