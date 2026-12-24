@@ -1,0 +1,8 @@
+NoNonsense Notes v7.1.6
+
+Höjdpunkter:
+- Översatt via Weblate
+- Rättade app-ID för F-Droid
+
+Detaljer:
+- Uppdaterade Gradle

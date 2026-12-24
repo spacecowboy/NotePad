@@ -1,0 +1,20 @@
+En antecknings- och att göra-app med öppen källkod som använder den senaste Android-tekniken.
+
+* Stöd för Dash Clock (ja, det fungerar fortfarande)
+* Aviseringar: ställ in påminnelser vid ett visst klockslag, med valfri upprepning på vissa veckodagar
+* Språkval
+* Widget med stöd för låsskärmen som kan ändras i storlek och konfigureras
+* Lösenordsskydda viktiga anteckningar
+* Flytta uppgifter mellan olika listor
+* Ändra uppgifternas ordning genom att dra dem
+* Integration med Androids agendawidget
+* Sökning
+* Använd emojier som taggar 🏷️
+* Ljusa och mörka teman
+* Säkerhetskopiera (importera och exportera) anteckningar till en JSON-fil
+* Synkronisera med en ORG-fil i det lokala lagringsutrymmet
+* Anteckningshistorik med alla tidigare versioner
+* Papperskorg för raderade anteckningar
+
+För att förbättra appen, donera eller bara dela idéer
+besök https://github.com/spacecowboy/NotePad

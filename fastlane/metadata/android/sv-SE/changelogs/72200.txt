@@ -1,0 +1,10 @@
+NoNonsense Notes v7.2.2
+
+Snabbrättning:
+* Tog bort co från Fastlane eftersom Play Butik inte stöder det. Korsikanska finns som språk i appen
+
+Och allt från v7.2.1
+* Uppdaterade beroenden
+* Lade till nya språk
+* Uppdaterade översättningarna via Weblate
+* La till det filnamn som krävs för säkerhetskopian i importfelet

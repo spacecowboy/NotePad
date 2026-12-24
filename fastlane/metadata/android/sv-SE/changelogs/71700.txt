@@ -1,0 +1,12 @@
+﻿NoNonsense Notes v7.1.7
+
+Höjdpunkter:
+- Översatt via Weblate
+- Uppdaterade appen och biblioteken för Android 14
+- Visa appanimationer endast om de är aktiverade i systeminställningarna
+- Gör raderna i sidomenyn kompaktare
+
+Detaljer:
+- Använd Java 17 i GitHub Actions
+- Felrättningar och stabilitetsförbättringar
+- Förbättrade testernas stabilitet

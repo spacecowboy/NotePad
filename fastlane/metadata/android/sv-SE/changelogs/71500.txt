@@ -1,0 +1,5 @@
+NoNonsense Notes v7.1.5
+
+Höjdpunkter:
+- Snabbrättning för publicering i Play Butik
+- Uppdaterade beroenden

@@ -1,0 +1,13 @@
+NoNonsense Notes v7.1.2
+
+Höjdpunkter:
+- Översatt via Weblate
+- Röstsökning fungerar igen
+- Fler datumformat att välja mellan
+- Visa "nästa månad" och år när uppgifter sorteras efter datum
+- Stöd för Androids automatiska säkerhetskopiering
+
+Detaljer:
+- Justeringar av dialogrutornas utseende
+- Felrättningar
+- Tog bort all föråldrad Google Tasks-kod, vilket bör dölja den störande dialogrutan för Google-konton

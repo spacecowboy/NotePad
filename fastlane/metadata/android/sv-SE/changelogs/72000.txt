@@ -1,0 +1,6 @@
+﻿NoNonsense Notes v7.2.0
+
+Höjdpunkter:
+- Uppdaterade översättningarna via Weblate
+- Lade till officiellt stöd för Android 15 (API 35)
+- Justerade layouten på sidan "anteckningshistorik"

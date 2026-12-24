@@ -1,0 +1,5 @@
+NoNonsense Notes v7.2.7
+
+Höjdpunkter:
+* Uppdaterade översättningarna via Weblate
+* Uppdaterade byggverktyg och beroenden

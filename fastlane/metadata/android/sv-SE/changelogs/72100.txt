@@ -1,0 +1,7 @@
+NoNonsense Notes v7.2.1
+
+Höjdpunkter:
+- Uppdaterade beroenden
+- Lade till nya språk
+- Uppdaterade översättningarna via Weblate
+- La till det filnamn som krävs för säkerhetskopian i importfelet
