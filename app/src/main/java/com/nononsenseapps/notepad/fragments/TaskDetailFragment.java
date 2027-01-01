@@ -577,9 +577,13 @@ public class TaskDetailFragment extends Fragment {
 			addNotification(not);
 
 			// And scroll to bottom. takes 300ms for item to appear.
-			editScrollView.postDelayed(
-					() -> editScrollView.fullScroll(ScrollView.FOCUS_DOWN),
-					300);
+			if (editScrollView != null) {
+				editScrollView.postDelayed(() -> {
+					if (editScrollView != null && isAdded()) {
+						editScrollView.fullScroll(ScrollView.FOCUS_DOWN);
+					}
+				}, 300);
+			}
 		}
 	}
 
